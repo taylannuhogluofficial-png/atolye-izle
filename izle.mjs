@@ -43,7 +43,12 @@ function pageText(html, anchor) {
   if (anchor) { anchor = decode(anchor); const i = lines.findIndex(l => l.includes(anchor)); if (i >= 0) lines = lines.slice(Math.max(0, i - 40), i + 160); }
   return lines.join('\n').slice(0, 30000);
 }
+// a network failure (not an HTTP error) gets one more try a few seconds later
 async function get(url) {
+  try { return await get1(url); }
+  catch (e) { if (/HTTP \d/.test(e.message)) throw e; await new Promise(ok => setTimeout(ok, 4000)); return get1(url); }
+}
+async function get1(url) {
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 25000);
   try {
     const r = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' }, signal: ctl.signal, redirect: 'follow' });
