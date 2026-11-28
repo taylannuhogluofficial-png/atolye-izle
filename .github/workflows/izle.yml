@@ -1,0 +1,31 @@
+# Every 10 minutes: read the sources, notify the phone (ntfy) about anything new, keep what was seen.
+# A run with nothing new changes no file and makes no commit.
+name: izle
+on:
+  schedule: [{ cron: '*/10 * * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: izle, cancel-in-progress: false }
+jobs:
+  izle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node izle.mjs
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Ask the Atölye site to check the school mail
+        run: curl -s -m 40 https://taylannuhoglu.com/izle/posta || true
+      - name: Keep what was seen
+        run: |
+          if [ -n "$(git status --porcelain state.json feed.json)" ]; then
+            git config user.name "atolye-izle"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json feed.json
+            git commit -q -m "İzle: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q
+          fi

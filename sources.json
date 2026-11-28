@@ -1,0 +1,671 @@
+{
+ "checked": "2026-11-28",
+ "sources": [
+  {
+   "id": "mitnews-sloan",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT News – Sloan School of Management (RSS)",
+   "kind": "rss",
+   "url": "https://news.mit.edu/rss/school/management"
+  },
+  {
+   "id": "mitnews-or",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT News – Operations research topic (RSS)",
+   "kind": "rss",
+   "url": "https://news.mit.edu/rss/topic/operations-research",
+   "note": "Low volume; ORC's own WordPress feed is empty"
+  },
+  {
+   "id": "mitnews-econ",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MIT News – Economics topic (RSS)",
+   "kind": "rss",
+   "url": "https://news.mit.edu/rss/topic/economics"
+  },
+  {
+   "id": "mitnews-poverty",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MIT News – Poverty research / J-PAL topic (RSS)",
+   "kind": "rss",
+   "url": "https://news.mit.edu/rss/topic/poverty-research-and-alleviation"
+  },
+  {
+   "id": "mit-econ-rss",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MIT Economics department (RSS)",
+   "kind": "rss",
+   "url": "https://economics.mit.edu/rss.xml"
+  },
+  {
+   "id": "yt-mitsloan",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT Sloan School of Management (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaUvoQTl3-vcwSgcHQlvGKg"
+  },
+  {
+   "id": "yt-mitsloan-adm",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT Sloan Admissions (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtlOAjz5Pn3-nBPDZdLPeLw"
+  },
+  {
+   "id": "yt-jpal",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "J-PAL (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-2mgjXoFuZwkdHAsYDJ_Q"
+  },
+  {
+   "id": "page-mban-admissions",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT MBAn – Admissions & deadline",
+   "kind": "page",
+   "url": "https://mitsloan.mit.edu/master-of-business-analytics/admissions",
+   "anchor": "All applications should be received by 3:00 p.m. ET on the deadline date",
+   "note": "Shows deadline January 5, 2027 / decision March 4, 2027"
+  },
+  {
+   "id": "page-mban-events",
+   "programs": [
+    "mit-mban"
+   ],
+   "school": "MIT",
+   "label": "MIT MBAn – Admissions events",
+   "kind": "page",
+   "url": "https://mitsloan.mit.edu/master-of-business-analytics/admissions-events",
+   "anchor": "Virtual Monthly Info Sessions"
+  },
+  {
+   "id": "page-dedp-admissions",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MIT DEDP master's – Admissions",
+   "kind": "page",
+   "url": "https://economics.mit.edu/academic-programs/masters-programs/masters-data-economics-and-development-policy-dedp/dedp",
+   "anchor": "The application deadline is",
+   "note": "Spring 2028 cohort, deadline January 15, 2027"
+  },
+  {
+   "id": "page-dedp-news",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MIT DEDP – News list",
+   "kind": "page",
+   "url": "https://economics.mit.edu/academic-programs/masters-programs/masters-data-economics-and-development-policy-dedp/dedp-news",
+   "anchor": "students and alumni"
+  },
+  {
+   "id": "page-dedp-micromasters",
+   "programs": [
+    "mit-dedp"
+   ],
+   "school": "MIT",
+   "label": "MITx MicroMasters DEDP – master's pathway",
+   "kind": "page",
+   "url": "https://micromasters.mit.edu/dedp/dedp-masters/",
+   "anchor": "Application and Admissions"
+  },
+  {
+   "id": "yt-hbs",
+   "programs": [
+    "hbs-2plus2"
+   ],
+   "school": "Harvard",
+   "label": "Harvard Business School (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk8n46m74K5XWfdeBzOXDfA",
+   "note": "Official channel linked from hbs.edu; no separate admissions channel found"
+  },
+  {
+   "id": "page-hbs-dates",
+   "programs": [
+    "hbs-2plus2"
+   ],
+   "school": "Harvard",
+   "label": "HBS MBA – Application dates (incl. 2+2 round)",
+   "kind": "page",
+   "url": "https://www.hbs.edu/mba/admissions/application-dates",
+   "anchor": "2+2 Deferred Admission Applicants",
+   "note": "2+2 round deadline April 28, 2027; decision TBA"
+  },
+  {
+   "id": "page-hbs-2plus2-process",
+   "programs": [
+    "hbs-2plus2"
+   ],
+   "school": "Harvard",
+   "label": "HBS 2+2 – Application process",
+   "kind": "page",
+   "url": "https://www.hbs.edu/mba/admissions/application-process/college-students-2-2/2-2-application-process",
+   "anchor": "2+2 applications have only one deadline",
+   "note": "States application opens December 2026, deadline April 28, 2027"
+  },
+  {
+   "id": "yt-stanford-msande",
+   "programs": [
+    "stanford-mse"
+   ],
+   "school": "Stanford",
+   "label": "Stanford Management Science and Engineering (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCODx2y4nqlDpkraXPCiEXuQ"
+  },
+  {
+   "id": "yt-stanford-eng",
+   "programs": [
+    "stanford-mse"
+   ],
+   "school": "Stanford",
+   "label": "Stanford School of Engineering (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdKG2JnvPu6mY1NDXYFfN0g"
+  },
+  {
+   "id": "yt-stanford-gsb",
+   "programs": [
+    "stanford-gsb"
+   ],
+   "school": "Stanford",
+   "label": "Stanford Graduate School of Business (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGwuxdEeCf0TIA2RbPOj-8g"
+  },
+  {
+   "id": "page-msande-ms-admission",
+   "programs": [
+    "stanford-mse"
+   ],
+   "school": "Stanford",
+   "label": "Stanford MS&E – MS admission timeline & deadlines",
+   "kind": "page",
+   "url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
+   "anchor": "MS Application timeline",
+   "note": "Deadline December 1, 2026 for Autumn 2027-28"
+  },
+  {
+   "id": "page-msande-news",
+   "programs": [
+    "stanford-mse"
+   ],
+   "school": "Stanford",
+   "label": "Stanford MS&E – News list",
+   "kind": "page",
+   "url": "https://msande.stanford.edu/news",
+   "anchor": "Main content start",
+   "note": "No RSS; dated article list follows the anchor in raw HTML"
+  },
+  {
+   "id": "page-msande-events",
+   "programs": [
+    "stanford-mse"
+   ],
+   "school": "Stanford",
+   "label": "Stanford MS&E – Events",
+   "kind": "page",
+   "url": "https://msande.stanford.edu/events",
+   "anchor": "Main content start",
+   "note": "Mostly seminars/defenses/commencement; low applicant relevance"
+  },
+  {
+   "id": "page-gsb-deadlines",
+   "programs": [
+    "stanford-gsb"
+   ],
+   "school": "Stanford",
+   "label": "Stanford GSB MBA – Deadlines",
+   "kind": "page",
+   "url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+   "anchor": "Selecting an Application Round",
+   "note": "2026–27: R1 09 Sep 2026, R2 06 Jan 2027, R3 07 Apr 2027"
+  },
+  {
+   "id": "page-gsb-deferred",
+   "programs": [
+    "stanford-gsb"
+   ],
+   "school": "Stanford",
+   "label": "Stanford GSB – Deferred Enrollment",
+   "kind": "page",
+   "url": "https://www.gsb.stanford.edu/programs/mba/admission/deferred-enrollment",
+   "anchor": "You are in a graduate program"
+  },
+  {
+   "id": "page-gsb-events",
+   "programs": [
+    "stanford-gsb"
+   ],
+   "school": "Stanford",
+   "label": "Stanford GSB MBA – Admission events",
+   "kind": "page",
+   "url": "https://www.gsb.stanford.edu/programs/mba/admission/events",
+   "anchor": "Narrow your results",
+   "note": "Event list (dates, Meet an MBA Student etc.) present in raw HTML"
+  },
+  {
+   "id": "page-gsb-newsroom",
+   "programs": [
+    "stanford-gsb"
+   ],
+   "school": "Stanford",
+   "label": "Stanford GSB – Newsroom",
+   "kind": "page",
+   "url": "https://www.gsb.stanford.edu/newsroom",
+   "anchor": "news and research from Stanford Graduate School of Business",
+   "note": "No RSS on gsb.stanford.edu; dated story list in raw HTML"
+  },
+  {
+   "id": "yale-insights-rss",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale Insights (RSS)",
+   "kind": "rss",
+   "url": "https://insights.som.yale.edu/rss",
+   "note": "Advertised as /rss/all/rss.xml in page head; /rss returns the same feed"
+  },
+  {
+   "id": "yt-yalesom",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale School of Management (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-NVYNjSpxgnZorM1t2TF1w"
+  },
+  {
+   "id": "page-yale-silver",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale SOM – Silver Scholars admissions",
+   "kind": "page",
+   "url": "https://som.yale.edu/programs/mba/admissions/silver-scholars",
+   "anchor": "regardless of whether your graduation date falls before or after the deadline",
+   "note": "2026-27 rounds: Sep 15 2026, Jan 6 2027, Apr 7 2027"
+  },
+  {
+   "id": "page-yale-mba-events",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale SOM MBA – Admissions events",
+   "kind": "page",
+   "url": "https://som.yale.edu/programs/mba/admissions/mba-admissions-events",
+   "anchor": "Student-hosted Events",
+   "note": "Event list with dates in raw HTML"
+  },
+  {
+   "id": "page-yale-mba-blog",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale SOM – MBA Blog & News (admissions blog)",
+   "kind": "page",
+   "url": "https://som.yale.edu/blog",
+   "anchor": "MBA Blog &amp; News",
+   "note": "No RSS; dated post list in raw HTML (anchor HTML-escaped in source; text 'MBA Blog & News')"
+  },
+  {
+   "id": "page-yale-news",
+   "programs": [
+    "yale-silver"
+   ],
+   "school": "Yale",
+   "label": "Yale SOM – School headlines",
+   "kind": "page",
+   "url": "https://som.yale.edu/news",
+   "anchor": "School Headlines"
+  },
+  {
+   "id": "page-cam-mphileds-apply",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge MPhil Economics & Data Science – How & when to apply",
+   "kind": "page",
+   "url": "https://www.econ.cam.ac.uk/apply/postgraduate/courses/mphil-data/how-when-apply",
+   "anchor": "Application Deadlines (2027 to 2028 Academic Year)",
+   "note": "Funding deadline 8 Dec 2026; final deadline 2 Feb 2027; Gates US 15 Oct 2026"
+  },
+  {
+   "id": "page-cam-mphileds",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge MPhil Economics & Data Science – Course overview",
+   "kind": "page",
+   "url": "https://www.econ.cam.ac.uk/apply/postgraduate/courses/mphil-data",
+   "anchor": "Course Information for 2027-28"
+  },
+  {
+   "id": "page-cam-econ-news",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge Faculty of Economics – News 2026",
+   "kind": "page",
+   "url": "https://www.econ.cam.ac.uk/news/2026",
+   "anchor": "Faculty News",
+   "note": "Year-based path; switch to /news/2027 in January"
+  },
+  {
+   "id": "page-cam-econ-events",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge Faculty of Economics – Events 2026",
+   "kind": "page",
+   "url": "https://www.econ.cam.ac.uk/events/2026",
+   "anchor": "Faculty Events",
+   "note": "Year-based path; /events/2027 also exists"
+  },
+  {
+   "id": "page-cam-pg-openday",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge Postgraduate Open Days",
+   "kind": "page",
+   "url": "https://www.postgraduate.study.cam.ac.uk/openday",
+   "anchor": "Virtual Postgraduate Open Days"
+  },
+  {
+   "id": "cam-news-rss",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "University of Cambridge – Latest news (RSS)",
+   "kind": "rss",
+   "url": "https://www.cam.ac.uk/news/feed",
+   "note": "University-wide, not economics-specific"
+  },
+  {
+   "id": "yt-cambridge",
+   "programs": [
+    "cambridge-mphil"
+   ],
+   "school": "Cambridge",
+   "label": "Cambridge University (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc5vZEM1MLUzCrg_aZIJdeA",
+   "note": "University-wide; no Faculty of Economics channel found"
+  },
+  {
+   "id": "oii-rss",
+   "programs": [
+    "oxford-sds"
+   ],
+   "school": "Oxford",
+   "label": "Oxford Internet Institute – News (RSS)",
+   "kind": "rss",
+   "url": "https://www.oii.ox.ac.uk/feed/",
+   "note": "WordPress main feed = OII news posts"
+  },
+  {
+   "id": "yt-oii",
+   "programs": [
+    "oxford-sds"
+   ],
+   "school": "Oxford",
+   "label": "Oxford Internet Institute (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0uO3IgxaHRBNsjXJw6Px9g"
+  },
+  {
+   "id": "page-oii-mscsds",
+   "programs": [
+    "oxford-sds"
+   ],
+   "school": "Oxford",
+   "label": "OII MSc Social Data Science – programme & deadlines",
+   "kind": "page",
+   "url": "https://www.oii.ox.ac.uk/study/msc-in-social-data-science/",
+   "anchor": "Start date:",
+   "note": "October 2027 entry; deadlines 13 Nov 2026 and 7 Jan 2027"
+  },
+  {
+   "id": "page-oii-events",
+   "programs": [
+    "oxford-sds"
+   ],
+   "school": "Oxford",
+   "label": "OII – Events",
+   "kind": "page",
+   "url": "https://www.oii.ox.ac.uk/news-events/events/",
+   "anchor": "our upcoming events below",
+   "note": "Event list (dates/venues) in raw HTML after the anchor"
+  },
+  {
+   "id": "yt-cbs",
+   "programs": [
+    "columbia-msba",
+    "columbia-mba"
+   ],
+   "school": "Columbia",
+   "label": "Columbia Business School (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwWeR7z1tDD-SFkWjQrUrQA"
+  },
+  {
+   "id": "yt-columbia-eng",
+   "programs": [
+    "columbia-msba"
+   ],
+   "school": "Columbia",
+   "label": "Columbia Engineering (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4FBA16OIE-cuHLATrdxJpA",
+   "note": "youtube.com/user/columbiaseas; the @ColumbiaEngineering channel is dormant (last 2016)"
+  },
+  {
+   "id": "page-colecon-news",
+   "programs": [
+    "columbia-ma"
+   ],
+   "school": "Columbia",
+   "label": "Columbia Economics – Department news",
+   "kind": "page",
+   "url": "https://econ.columbia.edu/category/news/",
+   "anchor": "Select Page",
+   "note": "WordPress RSS disabled (/feed/ returns HTML); news titles follow the anchor in raw HTML"
+  },
+  {
+   "id": "ical-colecon-events",
+   "programs": [
+    "columbia-ma"
+   ],
+   "school": "Columbia",
+   "label": "Columbia Economics – Events calendar (iCal)",
+   "kind": "page",
+   "url": "https://econ.columbia.edu/all_econ_events/?ical=1",
+   "anchor": "BEGIN:VEVENT",
+   "note": "Machine-readable iCalendar (text/calendar), not RSS; only 1 upcoming event (Apr 2027) at check time"
+  },
+  {
+   "id": "page-colecon-ma-admissions",
+   "programs": [
+    "columbia-ma"
+   ],
+   "school": "Columbia",
+   "label": "Columbia MA Economics – Admissions information",
+   "kind": "page",
+   "url": "https://econ.columbia.edu/masters/admissions/",
+   "anchor": "Admissions Information Master of Arts in Economics",
+   "note": "No deadlines on dept page; deadlines are on gsas.columbia.edu (403 to curl)"
+  },
+  {
+   "id": "page-colecon-ma-faq",
+   "programs": [
+    "columbia-ma"
+   ],
+   "school": "Columbia",
+   "label": "Columbia MA Economics – Admissions FAQ",
+   "kind": "page",
+   "url": "https://econ.columbia.edu/masters/admissions/faq/",
+   "anchor": "When can I apply?"
+  },
+  {
+   "id": "kellogg-insight-rss",
+   "programs": [
+    "kellogg-mim",
+    "kellogg-fl"
+   ],
+   "school": "Northwestern",
+   "label": "Kellogg Insight (RSS)",
+   "kind": "rss",
+   "url": "https://insight.kellogg.northwestern.edu/feed/rss"
+  },
+  {
+   "id": "nu-now-rss",
+   "programs": [
+    "nw-mlds",
+    "kellogg-mim",
+    "kellogg-fl"
+   ],
+   "school": "Northwestern",
+   "label": "Northwestern Now – all stories (RSS)",
+   "kind": "rss",
+   "url": "https://news.northwestern.edu/feeds/allStories",
+   "note": "University-wide"
+  },
+  {
+   "id": "yt-kellogg",
+   "programs": [
+    "kellogg-mim",
+    "kellogg-fl"
+   ],
+   "school": "Northwestern",
+   "label": "Kellogg School of Management (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-FLdSMY1eGwn-pzA8e4qHw"
+  },
+  {
+   "id": "yt-nu-engineering",
+   "programs": [
+    "nw-mlds"
+   ],
+   "school": "Northwestern",
+   "label": "Northwestern Engineering (YouTube)",
+   "kind": "youtube",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX2Xg61G1tDeyzDkBDya7tw"
+  },
+  {
+   "id": "page-mlds-admissions",
+   "programs": [
+    "nw-mlds"
+   ],
+   "school": "Northwestern",
+   "label": "Northwestern MS MLDS – Admissions & deadlines",
+   "kind": "page",
+   "url": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/index.html",
+   "anchor": "The program has two deadlines",
+   "note": "Scholarship priority Dec 1, 2026; regular Jan 15, 2027"
+  },
+  {
+   "id": "page-mlds-events",
+   "programs": [
+    "nw-mlds"
+   ],
+   "school": "Northwestern",
+   "label": "Northwestern MS MLDS – Events",
+   "kind": "page",
+   "url": "https://www.mccormick.northwestern.edu/machine-learning-data-science/inside-our-program/events/index.php",
+   "anchor": "EVENT DETAILS",
+   "note": "Calendar entries in raw HTML (includes academic-calendar items)"
+  },
+  {
+   "id": "page-mccormick-news",
+   "programs": [
+    "nw-mlds"
+   ],
+   "school": "Northwestern",
+   "label": "Northwestern Engineering (McCormick) – News",
+   "kind": "page",
+   "url": "https://www.mccormick.northwestern.edu/news/",
+   "anchor": "Mc Cormick in the Media",
+   "note": "Official RSS /rss/mcc.xml is empty; dated story list follows the filter list in raw HTML"
+  },
+  {
+   "id": "page-kellogg-mim-admissions",
+   "programs": [
+    "kellogg-mim"
+   ],
+   "school": "Northwestern",
+   "label": "Kellogg MiM – Admissions & deadlines",
+   "kind": "page",
+   "url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/",
+   "anchor": "Upcoming deadline for the Master in Management Program",
+   "note": "R1 Oct 28 2026, R2 Jan 13 2027, R3 Apr 21 2027"
+  },
+  {
+   "id": "page-kellogg-kfl-admissions",
+   "programs": [
+    "kellogg-fl"
+   ],
+   "school": "Northwestern",
+   "label": "Kellogg Future Leaders – Admissions & deadline",
+   "kind": "page",
+   "url": "https://www.kellogg.northwestern.edu/admissions/kfl-admissions/",
+   "anchor": "Upcoming deadline for Kellogg Future Leaders",
+   "note": "Deadline April 21, 2027; decision June 23, 2027"
+  },
+  {
+   "id": "page-kellogg-events",
+   "programs": [
+    "kellogg-mim",
+    "kellogg-fl"
+   ],
+   "school": "Northwestern",
+   "label": "Kellogg – Admissions events",
+   "kind": "page",
+   "url": "https://www.kellogg.northwestern.edu/admissions/admissions-events/",
+   "anchor": "Explore all events",
+   "note": "Upcoming events (all programmes) with dates in raw HTML"
+  }
+ ]
+}
