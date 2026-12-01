@@ -18,14 +18,16 @@ jobs:
       - run: node izle.mjs
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Fetch what the site cannot reach (hourly)
+        run: node aktar.mjs || true
       - name: Ask the Atölye site to check the school mail
         run: curl -s -m 40 https://taylannuhoglu.com/izle/posta || true
       - name: Keep what was seen
         run: |
-          if [ -n "$(git status --porcelain state.json feed.json)" ]; then
+          if [ -n "$(git status --porcelain state.json feed.json aktar.json)" ]; then
             git config user.name "atolye-izle"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add state.json feed.json
+            git add state.json feed.json aktar.json
             git commit -q -m "İzle: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q
           fi
